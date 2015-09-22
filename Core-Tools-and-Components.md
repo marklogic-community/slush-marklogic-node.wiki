@@ -1,5 +1,3 @@
-# Core tools
-
 Once you created a new project, you will need to go through a few additional steps to get the code up and running. It relies on a few tools for that purpose:
 
 - [Roxy](https://github.com/marklogic/roxy)

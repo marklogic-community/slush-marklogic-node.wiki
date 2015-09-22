@@ -7,7 +7,7 @@ It comes with a barebones application, with a few of the most commonly used feat
 ## Further reading
 
 - [The README for the generator](https://github.com/marklogic/slush-marklogic-node)
-- [[Components]]
+- [[Core Tools and Components]]
 - [[Project folder structure]]
 - [[Customization recipes]]
 - [[REST extensions]]

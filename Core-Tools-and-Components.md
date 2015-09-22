@@ -54,6 +54,20 @@ The other major task is to launch the Express listener that forms the [[Middle-l
 
 # Front-end Components
 
+## CSS 
+Your newly created project will have a basic grey header and footer with 
+MarkLogic logos. The styles are all based on Bootstrap and contained in 
+main.less. 
+
+At the top of main.less, there are several @imported files and some are commented 
+out. The file uiux.less will style your form items. Each site comes with two optional
+designs: blues and MLU. Blues is a Bootswatch design and it is blue and flat. 
+MLU is based on our site: [MarkLogic University Registration](https://mlu.marklogic.com/registration). 
+
+You can use either main.less or blues.less or mlu.less.  You must include main.less 
+and uiux.less files for basic styling. See more about customizing on the Customization 
+Recipes page. 
+
 ## ML Search
 
 [ml-search-ng](https://github.com/joemfb/ml-search-ng)

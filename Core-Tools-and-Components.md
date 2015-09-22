@@ -57,7 +57,8 @@ The other major task is to launch the Express listener that forms the [[Middle-l
 ## CSS 
 Your newly created project will have a basic grey header and footer with 
 MarkLogic logos. The styles are all based on Bootstrap and contained in 
-main.less. 
+main.less. Review [Bootstrap's documentation](http://getbootstrap.com/) to see
+what classes and designs are available to you. 
 
 At the top of main.less, there are several @imported files and some are commented 
 out. The file uiux.less will style your form items. Each site comes with two optional

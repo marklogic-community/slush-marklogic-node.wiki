@@ -89,5 +89,8 @@ have two ways of managing your edits. You can add your classes to main.less or
 you can import an additional less file in main.less. If you create a separate 
 file then it is simple to remove your design and get back to plain look.
 Add @import "mynewdesign.less" on line 9 or right after the uiux.less import.
-The reason to add edits to the main.less is @imports increase the the load time
-in the browser. 
+
+Imports do take a toll on the load time in a browser. For that reason, it makes
+sense to add edits to the main.less. This varies based on project and should be
+monitored and considered when designing. It depends on what you are tryingt to
+accomplish. 

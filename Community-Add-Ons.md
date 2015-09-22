@@ -1,7 +1,7 @@
 This page describes various drop-in community add-ons available for Slush generated MarkLogic apps.
 
 ## Google Maps
-AngularJS directives with Google Maps integration for use with MarkLogic REST-api.
+AngularJS directives with Google Maps integration for use with MarkLogic REST-api.  
 [ml-google-maps-ng](http://grtjn.github.io/ml-google-maps-ng)
 
 ## Lodlive
@@ -10,5 +10,5 @@ LodLive project provides a demonstration of the use of Linked Data standards (RD
 [ml-lodlive-ng](http://grtjn.github.io/ml-lodlive-ng)
 
 ## HighCharts
-Interactive JavaScript charts for your web pages.
+Interactive JavaScript charts for your web pages.  
 [ml-highcharts-ng](https://github.com/ryanjdew/ml-highcharts-ng)

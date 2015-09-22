@@ -91,6 +91,6 @@ file then it is simple to remove your design and get back to plain look.
 Add @import "mynewdesign.less" on line 9 or right after the uiux.less import.
 
 Imports do take a toll on the load time in a browser. For that reason, it makes
-sense to add edits to the main.less. This varies based on project and should be
-monitored and considered when designing. It depends on what you are tryingt to
+sense to add edits to the main.less. This varies based on project goals and should 
+be monitored and considered when designing. It depends on what you are trying to
 accomplish. 

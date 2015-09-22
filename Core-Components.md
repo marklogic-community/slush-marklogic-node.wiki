@@ -104,10 +104,16 @@ Angular’s data binding.
 # Development Tools
 
 ## Lodash
+A JavaScript utility library delivering consistency, modularity, performance, & extras.
+[https://lodash.com/](https://lodash.com/)
 
 ## JSHint
+A tool that helps to detect errors and potential problems in your JavaScript code.
+[http://jshint.com/](http://jshint.com/)
 
 ## BrowserSync
+Time-saving synchronised browser testing.
+[http://www.browsersync.io/](http://www.browsersync.io/)
 
 # Testing
 
@@ -116,3 +122,6 @@ Angular’s data binding.
 Karma was written by the same folks who write Angular , so it was designed with Angular in mind.  It’s really just a wrapper around already popular testing tools like Jasmine, Mocha, PhantomJS, etc.  The fact that it was designed for angular and that there are many community examples of how to use it make it a pretty easy choice for unit testing Angular apps.
 
 ## Angular Mocks
+The Angular Mocks ngMock module provides support to inject and mock Angular services into unit tests. In addition, ngMock also extends various core ng services such that they can be inspected and controlled in a synchronous manner within test code.
+
+[More Information](https://docs.angularjs.org/api/ngMock)

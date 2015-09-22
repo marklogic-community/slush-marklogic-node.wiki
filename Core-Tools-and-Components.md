@@ -64,7 +64,7 @@ out. The file uiux.less will style your form items. Each site comes with two opt
 designs: blues and MLU. Blues is a Bootswatch design and it is blue and flat. 
 MLU is based on our site: [MarkLogic University Registration](https://mlu.marklogic.com/registration). 
 
-You can use either main.less or blues.less or mlu.less.  You must include main.less 
+You can use main.less or blues.less or mlu.less.  You must include main.less 
 and uiux.less files for basic styling. See more about customizing on the Customization 
 Recipes page. 
 

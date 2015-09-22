@@ -3,6 +3,7 @@
 Recipes on this page:
 
 - [Add a facet](#add-a-search-facet)
+- [Change the CSS](#change-the-css)
 
 ## Add a [search facet](http://docs.marklogic.com/guide/search-dev/search-api#id_77403)
 
@@ -65,3 +66,28 @@ Then run this to deploy those updated options to the MarkLogic server:
 
 If the index and option are configured correctly, and are populated with some
 data, you should see the 'Name' facet on the search page.
+
+## Change the CSS
+
+You have several options for customizing your new project. 
+
+### Use the default look that comes with slush. 
+
+There is no need to change anything if using the default look.
+
+### Use one of the two included designs.
+
+Choose one of the designs and uncomment it from main.less. Gulp will pick up 
+your change to main.less and the design will change immediately in the browser 
+after you save. Only uncomment one of the designs. Do not try to use both 
+designs simultaneously.
+
+### Strike off on your own.
+
+We suggest you include main.less and uiux.less and add your changes. You
+have two ways of managing your edits. You can add your classes to main.less or
+you can import an additional less file in main.less. If you create a separate 
+file then it is simple to remove your design and get back to plain look.
+Add @import "mynewdesign.less" on line 9 or right after the uiux.less import.
+The reason to add edits to the main.less is @imports increase the the load time
+in the browser. 

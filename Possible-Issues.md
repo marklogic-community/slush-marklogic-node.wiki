@@ -55,6 +55,5 @@ As with all projects there are some possible issues that you may encounter while
   * *Detection*: ``Error: listen EADDRINUSE`` - when attempting to run gulp serve-local multiple times
   * *Effect*:  Unable to run another instance of a different generated application
   * *Solutions*
-     * Change the BrowserSync UI page port ``ui:{ port: 3045 }`` to ~line 593 of your generated gulpfile.js. Feel free to use any open port - *3045* is just an example that may work.
-     * Turn off BrowserSync UI page by adding ``ui:false``, to ~line 593 of one of your generated gulpfile.js
-     * Remove BrowserSync *not suggested*
+     * *Recommended:*  Change the BrowserSync port from 3000 to 3045 in your generated gulpfile.js. Any open port will work. 
+     * *NOT Recommended:* Turn off BrowserSync  by adding ui:false, to ~line 593 of one of your generated gulpfile.js. 

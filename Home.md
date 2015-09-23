@@ -12,5 +12,6 @@ It comes with a barebones application, with a few of the most commonly used feat
 - [[Community Add Ons]]
 - [[Customization recipes]]
 - [[REST extensions]]
+- [[Possible Issues]]
 - [[Background]]
 - [[Explaining the stack]]

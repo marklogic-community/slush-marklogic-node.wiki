@@ -51,11 +51,11 @@ As with all projects there are some possible issues that you may encounter while
      2. Rerun ``npm install`` followed by ``bower install``. Watch for errors in either, warnings are generally fine.
 
 * [#211] Port In Use Error When Running Multiple Instances of Slush Generated Sites
-The slush template supports running only one browser-sync demo out of the box. For running multiple ones, either use ''--nosync'' or change the browser-sync port as follows:
+(The slush template supports running only one browser-sync demo out of the box. For running multiple ones, either use ``--nosync`` or change the browser-sync port as follows.)
   * *Cause*: Browser Sync have bug dealing with UI port selection ([link](https://github.com/BrowserSync/browser-sync/issues/727))
   * *Detection*: ``Error: listen EADDRINUSE`` - when attempting to run gulp serve-local multiple times
   * *Effect*:  Unable to run another instance of a different generated application
   * *Solutions*
      * *Recommended:*  Change the BrowserSync port from 3000 to 3045 in your generated gulpfile.js. Any open port will work. 
-     * *Recommended:* Use the ''--nosync'' option at the command-line.
+     * *Recommended:* Use the ``--nosync`` option at the command-line.
      * *NOT Recommended:* Turn off BrowserSync  by adding ui:false, to ~line 593 of one of your generated gulpfile.js. 

@@ -12,3 +12,4 @@ LodLive project provides a demonstration of the use of Linked Data standards (RD
 ## HighCharts
 Interactive JavaScript charts for your web pages.  
 [ml-highcharts-ng](https://github.com/ryanjdew/ml-highcharts-ng)
+[Instructions for Slush](https://github.com/marklogic/slush-marklogic-node/issues/167#issuecomment-140533626)

@@ -56,4 +56,5 @@ As with all projects there are some possible issues that you may encounter while
   * *Effect*:  Unable to run another instance of a different generated application
   * *Solutions*
      * *Recommended:*  Change the BrowserSync port from 3000 to 3045 in your generated gulpfile.js. Any open port will work. 
+     * *Recommended:* Use the --nosync option at the command-line.
      * *NOT Recommended:* Turn off BrowserSync  by adding ui:false, to ~line 593 of one of your generated gulpfile.js. 

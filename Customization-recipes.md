@@ -77,8 +77,8 @@ There is no need to change anything if using the default look.
 
 ### Use one of the two included designs.
 
-Choose one of the designs and uncomment it from main.less. Gulp will pick up 
-your change to main.less and the design will change immediately in the browser 
+Choose one of the designs and uncomment it from ui/styles/main.less. Gulp will pick up 
+your change to ui/styles/main.less and the design will change immediately in the browser 
 after you save. Only uncomment one of the designs. Do not try to use both 
 designs simultaneously.
 

@@ -46,4 +46,4 @@ The Front-end is built in dynamic HTML using JavaScript and CSS. AngularJS is us
 
 You will be changing this part most heavily. It fully controls look and feel of the resulting web application.
 
-See [[Project folder structure]] and [[Components]] for more details how everything is arranged on the filesystem, and where to make changes to bend the application to where you want it to go.
+See [[Project folder structure]] and [[Core Tools and Components]] for more details how everything is arranged on the filesystem, and where to make changes to bend the application to where you want it to go.

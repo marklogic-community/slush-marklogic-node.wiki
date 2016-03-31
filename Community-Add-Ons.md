@@ -19,5 +19,5 @@ Interactive JavaScript charts for your web pages.
 [Instructions for Slush](https://github.com/marklogic/slush-marklogic-node/issues/167#issuecomment-140533626)
 
 ## mlUploader
-Directive for uploading multiple files to the /v1/documents endpoint in MarkLogic. Creates HTML elements for drag and drop upload as well as the option to use a file chooser. Can be installed via bower. No other back end code needed.
+Directive for uploading multiple files to the /v1/documents endpoint in MarkLogic. Creates HTML elements for drag and drop upload as well as the option to use a file chooser. Can be installed via bower. No other back end code needed.  
 [ml-uploader](https://github.com/ryanjdew/ml-uploader)  

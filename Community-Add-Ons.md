@@ -21,3 +21,8 @@ Interactive JavaScript charts for your web pages.
 ## mlUploader
 Directive for uploading multiple files to the /v1/documents endpoint in MarkLogic. Creates HTML elements for drag and drop upload as well as the option to use a file chooser. Can be installed via bower. No other back end code needed.  
 [ml-uploader](https://github.com/ryanjdew/ml-uploader)  
+
+## Back-end Add Ons
+
+### ml-constraints
+Code for some advanced custom facets that support for instance mlHistogram. Can be installed via [MLPM](http://registry.demo.marklogic.com/). [ml-constraints](https://github.com/grtjn/ml-constraints)

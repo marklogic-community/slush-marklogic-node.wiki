@@ -1,14 +1,14 @@
 This page describes various drop-in community add-ons available for Slush generated MarkLogic apps:
 
-- Front-end
-  - D3-cloud
-  - Esri Maps
-  - Google Maps
-  - HighCharts
-  - Lodlive
-  - mlUploader
-- Back-end
-  - [[ml-constraints]]
+- [[Front-end|Community-Add-Ons#Front-end]]
+  - [[D3-cloud|Community-Add-Ons#D3-cloud]]
+  - [[Esri Maps|Community-Add-Ons#Esri-Maps]]
+  - [[Google Maps|Community-Add-Ons#Google-Maps]]
+  - [[HighCharts|Community-Add-Ons#HighCharts]]
+  - [[Lodlive|Community-Add-Ons#Lodlive]]
+  - [[mlUploader|Community-Add-Ons#mlUploader]]
+- [[Back-end|Community-Add-Ons#Back-end]]
+  - [[ml-constraints|Community-Add-Ons#ml-constraints]]
 
 ## Front-end
 
@@ -38,7 +38,7 @@ LodLive project provides a demonstration of the use of Linked Data standards (RD
 Directive for uploading multiple files to the /v1/documents endpoint in MarkLogic. Creates HTML elements for drag and drop upload as well as the option to use a file chooser. Can be installed via bower. No other back end code needed.  
 [ml-uploader](https://github.com/ryanjdew/ml-uploader)  
 
-## Back-end Add Ons
+## Back-end
 
 ### ml-constraints
 Code for some advanced custom facets that support for instance mlHistogram. Can be installed via [MLPM](http://registry.demo.marklogic.com/). [ml-constraints](https://github.com/grtjn/ml-constraints)

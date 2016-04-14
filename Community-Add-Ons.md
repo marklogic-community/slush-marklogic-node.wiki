@@ -7,6 +7,7 @@ This page describes various drop-in community add-ons available for Slush genera
   - [[HighCharts|Community-Add-Ons#HighCharts]]
   - [[Lodlive|Community-Add-Ons#Lodlive]]
   - [[mlUploader|Community-Add-Ons#mlUploader]]
+  - [[ml-highcharts-ng|Community-Add-Ons#ml-highcharts-ng]]
 - [[Back-end|Community-Add-Ons#Back-end]]
   - [[ml-constraints|Community-Add-Ons#ml-constraints]]
   - [[excel-lib|Community-Add-Ons#excel-lib]]
@@ -38,6 +39,10 @@ LodLive project provides a demonstration of the use of Linked Data standards (RD
 ### mlUploader
 Directive for uploading multiple files to the /v1/documents endpoint in MarkLogic. Creates HTML elements for drag and drop upload as well as the option to use a file chooser. Can be installed via bower. No other back end code needed.  
 [ml-uploader](https://github.com/ryanjdew/ml-uploader)  
+
+### ml-highcharts-ng
+Directive for using HighCharts with mlSearch. The charts can be used in response to searching and faceting, or a specific structured query can be bound to a chart.  
+[ml-highcharts-ng](https://github.com/ryanjdew/ml-highcharts-ng)  
 
 ## Back-end
 

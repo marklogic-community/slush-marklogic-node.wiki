@@ -9,6 +9,7 @@ This page describes various drop-in community add-ons available for Slush genera
   - [[mlUploader|Community-Add-Ons#mlUploader]]
 - [[Back-end|Community-Add-Ons#Back-end]]
   - [[ml-constraints|Community-Add-Ons#ml-constraints]]
+  - [[excel-lib|Community-Add-Ons#excel-lib]]
 
 ## Front-end
 
@@ -42,3 +43,6 @@ Directive for uploading multiple files to the /v1/documents endpoint in MarkLogi
 
 ### ml-constraints
 Code for some advanced custom facets that support for instance mlHistogram. Can be installed via [MLPM](http://registry.demo.marklogic.com/). [ml-constraints](https://github.com/grtjn/ml-constraints)
+
+### excel-lib
+Allows for the generation of Microsoft excel (.xlsx) files.. Can be installed via [MLPM](http://registry.demo.marklogic.com/). [excel-lib](https://github.com/Audarth/excel-libs)

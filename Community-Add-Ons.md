@@ -45,4 +45,4 @@ Directive for uploading multiple files to the /v1/documents endpoint in MarkLogi
 Code for some advanced custom facets that support for instance mlHistogram. Can be installed via [MLPM](http://registry.demo.marklogic.com/). [ml-constraints](https://github.com/grtjn/ml-constraints)
 
 ### excel-lib
-Allows for the generation of Microsoft excel (.xlsx) files.. Can be installed via [MLPM](http://registry.demo.marklogic.com/). [excel-lib](https://github.com/Audarth/excel-libs)
+Allows for the generation of Microsoft excel (.xlsx) files.. Can be installed via [MLPM](http://registry.demo.marklogic.com/). [excel-lib](https://github.com/Audarth/excel-lib)

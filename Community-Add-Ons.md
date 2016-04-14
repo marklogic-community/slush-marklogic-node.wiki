@@ -8,6 +8,7 @@ This page describes various drop-in community add-ons available for Slush genera
   - [[Lodlive|Community-Add-Ons#Lodlive]]
   - [[mlUploader|Community-Add-Ons#mlUploader]]
   - [[ml-highcharts-ng|Community-Add-Ons#ml-highcharts-ng]]
+  - [[ml-analytics-dashboard-ng|Community-Add-Ons#ml-analytics-dashboard-ng]]
 - [[Back-end|Community-Add-Ons#Back-end]]
   - [[ml-constraints|Community-Add-Ons#ml-constraints]]
   - [[excel-lib|Community-Add-Ons#excel-lib]]
@@ -43,6 +44,10 @@ Directive for uploading multiple files to the /v1/documents endpoint in MarkLogi
 ### ml-highcharts-ng
 Directive for using HighCharts with mlSearch. The charts can be used in response to searching and faceting, or a specific structured query can be bound to a chart.  
 [ml-highcharts-ng](https://github.com/ryanjdew/ml-highcharts-ng)  
+
+### ml-analytics-dashboard-ng
+The Analytics Dashboard is a reporting service that allows your users to easily create and share BI-style reports in minutes from a MarkLogic database.
+[ml-analytics-dashboard-ng](https://github.com/patrickmcelwee/ml-analytics-dashboard-ng)
 
 ## Back-end
 

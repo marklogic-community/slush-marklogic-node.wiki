@@ -71,3 +71,5 @@ Code for some advanced custom facets that support for instance mlHistogram. Can 
 
 ### triple-range-constraint
 Provides a module to easily create a MarkLogic custom constraint using a triple-range-query. This is helpful when composing a structured query. Can be installed via [MLPM](http://registry.demo.marklogic.com/).
+
+[triple-range-constraint](https://github.com/patrickmcelwee/triple-range-constraint)

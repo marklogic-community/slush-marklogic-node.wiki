@@ -12,6 +12,7 @@ This page describes various drop-in community add-ons available for Slush genera
 - [[Back-end|Community-Add-Ons#Back-end]]
   - [[excel-lib|Community-Add-Ons#excel-lib]]
   - [[ml-constraints|Community-Add-Ons#ml-constraints]]
+  - [[triple-range-constraint|Community-Add-Ons#triple-range-constraint]]
 
 ## Front-end
 
@@ -67,3 +68,6 @@ Allows for the generation of Microsoft excel (.xlsx) files.. Can be installed vi
 Code for some advanced custom facets that support for instance mlHistogram. Can be installed via [MLPM](http://registry.demo.marklogic.com/).
 
 [ml-constraints](https://github.com/grtjn/ml-constraints)
+
+### triple-range-constraint
+Provides a module to easily create a MarkLogic custom constraint using a triple-range-query. This is helpful when composing a structured query. Can be installed via [MLPM](http://registry.demo.marklogic.com/).

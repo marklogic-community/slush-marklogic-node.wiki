@@ -4,6 +4,7 @@ Recipes on this page:
 
 - [Add a facet](#add-a-search-facet)
 - [Change the CSS](#change-the-css)
+- [Removing Responsiveness](#removing-esponsiveness)
 
 ## Add a [search facet](http://docs.marklogic.com/guide/search-dev/search-api#id_77403)
 
@@ -94,3 +95,25 @@ Imports do take a toll on the load time in a browser. For that reason, it makes
 sense to add edits to the main.less. This varies based on project goals and should 
 be monitored and considered when designing. It depends on what you are trying to
 accomplish. 
+
+## Removing Responsiveness
+
+### Option one:
+
+Add the following variable to the top of the main.less file. This will change where the site sets the break points so the site will collapse at a smaller dimension.
+
+@container-large-desktop: (1070px + @grid-gutter-width);
+
+### Option two:
+
+These instructions are customized from the Bootstrap site specifically for our slush generated site.
+
+    1. Remove the <meta> from the index.html.
+
+    2. Add a width constraint to the main.less.
+
+        .content .container { width: 450px; }
+
+    3. Remove all the collapsing behavior from the navbar. This is in /root/root.html file.
+    
+    4. Change all the .col-md-* to .col-xs-* sitewide.

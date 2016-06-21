@@ -4,7 +4,7 @@ Recipes on this page:
 
 - [Add a facet](#add-a-search-facet)
 - [Change the CSS](#change-the-css)
-- [Removing Responsiveness](#removing-esponsiveness)
+- [Removing Responsiveness](#removing-responsiveness)
 
 ## Add a [search facet](http://docs.marklogic.com/guide/search-dev/search-api#id_77403)
 

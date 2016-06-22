@@ -1,4 +1,4 @@
-# UI/UX Details
+## UI/UX Details
 There are four themes available in the 1.1.1 release. Each one is a complete site that can be used right out of the box. However, it is likely you will want to make changes. 
 
 - [General tips](#general-tips)

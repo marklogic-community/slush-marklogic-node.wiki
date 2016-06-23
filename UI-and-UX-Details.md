@@ -28,6 +28,7 @@ the menu list. If you do not know, the generator will ask a couple of questions 
 pick a template for you.
 
 ### Default design
+- [Default Sample](http://slush-default.demo.marklogic.com)
 
 This is the same design as the first release. It does have a couple color variants
 to choose from: Admin, Blue and MLU. Choose one and uncomment it from **ui/styles/main.less**. Gulp will pick up your change to **ui/styles/main.less** and the design will 
@@ -35,6 +36,7 @@ change immediately in the browser after you save. Only uncomment one of the desi
 not try to use both designs simultaneously.
 
 ### 3-Columns
+- [3-Columns Sample](http://slush-3column.demo.marklogic.com)
 
 This design is for a document heavy or semantic based site. 
 
@@ -49,6 +51,7 @@ and end points to support it and you can display pins based on that.
 structure so please review it to make sure it fits your needs.
 
 ### Dashboard
+- [Dashboard Sample](http://slush-dashboard.demo.marklogic.com)
 
 Dashboard is based on [AdminLTE](https://almsaeedstudio.com/), a free Bootstrap 
 template. There are many more features that have not been wired up but are available 
@@ -67,6 +70,7 @@ want to have sub pages that only appear when you are on the profile section, suc
 administrative tasks.
 
 ### Map
+- [Map Sample](http://slush-map.demo.marklogic.com)
 
 The map template needs coordinates in the content.
 

@@ -9,6 +9,7 @@ This page describes various drop-in community add-ons available for Slush genera
   - [[HighCharts (ml-highcharts-ng)|Community-Add-Ons#highcharts-ml-highcharts-ng]]
   - [[Histogram (ml-histogram-ng)|Community-Add-Ons#histogram-ml-histogram-ng]]
   - [[Lodlive (ml-lodlive-ng)|Community-Add-Ons#lodlive-ml-lodlive-ng]]
+  - [[VisJS Graph Visualization (ml-visjs-graph-ng)|Community-Add-Ons#visjs-graph-visualization-ml-visjs-graph-ng]]
 - [[Back-end|Community-Add-Ons#Back-end]]
   - [[excel-lib|Community-Add-Ons#excel-lib]]
   - [[ml-constraints|Community-Add-Ons#ml-constraints]]
@@ -56,6 +57,11 @@ Directive for showing Histogram on top of (dynamically bucketed) date facets. De
 LodLive project provides a demonstration of the use of Linked Data standards (RDF, SPARQL) to browse RDF resources. The application aims to spread linked data principles using a simple and friendly interface with reusable techniques.
 
 [ml-lodlive-ng](http://grtjn.github.io/ml-lodlive-ng)
+
+### VisJS Graph Visualization (ml-visjs-graph-ng)
+Easily generate a graph visualization for triples stored in MarkLogic, based on the VisJS Network library.
+
+[ml-visjs-graph-ng](https://github.com/patrickmcelwee/ml-visjs-graph-ng)
 
 ## Back-end
 

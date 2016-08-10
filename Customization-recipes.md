@@ -49,14 +49,14 @@ To add the search constraint we need, add this inside the `<search:options>`
 element:
 
 ```xml
-<search:constraint name="Name">
-  <search:range type="xs:string" facet="true" collation="http://marklogic.com/collation/codepoint">
-    <search:facet-option>limit=5</search:facet-option>
-    <search:facet-option>frequency-order</search:facet-option>
-    <search:facet-option>descending</search:facet-option>
-    <search:element ns="" name="name"/>
-  </search:range>
-</search:constraint>
+<constraint name="Name">
+  <range type="xs:string" facet="true" collation="http://marklogic.com/collation/codepoint">
+    <facet-option>limit=5</facet-option>
+    <facet-option>frequency-order</facet-option>
+    <facet-option>descending</facet-option>
+    <element ns="" name="name"/>
+  </range>
+</constraint>
 ```
 
 Then run this to deploy those updated options to the MarkLogic server:

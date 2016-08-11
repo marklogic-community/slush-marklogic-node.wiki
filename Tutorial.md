@@ -16,29 +16,64 @@ Let's get started.
 
 To follow along with this tutorial, you need to make certain choices when you generate your app, **so read this whole section first**.
 
+TODO: something about working on the command line
+
 Work through the steps detailed in [the Getting Started section of the README](https://github.com/marklogic/slush-marklogic-node#getting-started), **with the following additions**:
 
 - When you ["Run the generator"](https://github.com/marklogic/slush-marklogic-node#run-the-generator), choose the default options and make your admin password 'admin'. Your console should look like this:
 
-[[https://gist.githubusercontent.com/patrickmcelwee/abfd96e3e1a534170d6c2798f89d5ca0/raw/727159daeb44665abb7a5acb14e18808016e970b/slush-tutorial-options.png|alt=slush-options]]
+[[https://gist.githubusercontent.com/patrickmcelwee/abfd96e3e1a534170d6c2798f89d5ca0/raw/2964dc89c9cbf6b26da071ae0d5f4e3086b08cef/slush-tutorial-options.png]]
 
 (If you need or really want to, you can of course enter something different, but just make the necessary changes to the steps ahead.)
 
-TODO: insert screenshot of app at this point
+When you navigate to `localhost:3000`, you will see the landing page for your newly generated DEMO application:
+
+[[https://gist.github.com/patrickmcelwee/abfd96e3e1a534170d6c2798f89d5ca0/raw/f8d9621ddff2ece2be4300e32e1627351648b297/slush-initial-landing-page.png]]
+
+TODO: call out features of landing page - Angular application
+
+Click on 'Search' in the top navigation bar. Since you haven't logged in and the search page is protected by the application's [loginService](https://github.com/marklogic/slush-marklogic-node/blob/master/app/templates/ui/app/login/login.service.js), the [Angular router](https://github.com/marklogic/slush-marklogic-node/blob/master/app/templates/ui/app/route/routes.js) will redirect you to a login page. For now, let's use the admin:admin user. 
+
+[[https://gist.github.com/patrickmcelwee/abfd96e3e1a534170d6c2798f89d5ca0/raw/f650ee7bf074918650668c5405007b4dea14697a/slush-default-login.png]]
+
+(NOTE: There is an application-specific user that has been created for you too. You can see and potentially change that user's password in the `deploy/build.properties` files of your generated source code. Role-based security is a major feature of MarkLogic. Later, you can experiment with using it to control which sets of documents different users have access to, for example. [TODO: maybe we should start using app-specific user?])
+
+Once you login, you will see a Search page, with a search bar - but no search results yet since we don't have any data!
+
+[[https://gist.github.com/patrickmcelwee/abfd96e3e1a534170d6c2798f89d5ca0/raw/48133dae483421531e60ebd8998c0d0fc1f15ec8/slush-initial-search.png]]
+
+**STOP!** Before we go any further, you need to check this new project into version control. Otherwise, you won't be able to tell your changes apart from the work done by the generator - and you won't be able to back out mistakes. In this tutorial, we will use git. So, enter the following into the command line:
+
+```bash
+cd {path-to-project}
+git init
+git add .
+git commit -am "Initial slush-marklogic-node generated demo app"
+```
+
+You can then optionally create a remote repository and push this code there as a backup, or to share with colleagues.
 
 TODO: describe the work that has been done and introduce some related general concepts
+
+TODO: describe the generated [[project folder structure]]
 
 ### Insert some sample data
 
 We've got a database all set up, but no data!
 
-Run the command in the [Sample Data section of the README] to load 3000 JSON documents about 3000 people.
+Run the command in the [Sample Data section of the README](https://github.com/marklogic/slush-marklogic-node#sample-data) to load 3000 JSON documents about 3000 people.
 
-Once you've done that, your application should look like this: [TODO: insert screenshot]
+TODO: describe how that works, mlcp, etc - mostly linking to other background
+
+Once you've done that, refresh `localhost:3000/search`. You should now see search results and facets on eye color and data collection:
+
+[[https://gist.github.com/patrickmcelwee/abfd96e3e1a534170d6c2798f89d5ca0/raw/b95b0f6fe1a68a5b19a9abcefd6f5006181e5b00/slush-search-sample-data-initial.png]]
 
 TODO: call out facet; call out search; call out detail page; similar docs?; other stuff that comes out of the box
 
 ## Let's start customizing this demo!
+
+TODO: something about text editors / IDEs - referencing section on landing page, which we might actually migrate to the Wiki
 
 ### Create a new facet
 

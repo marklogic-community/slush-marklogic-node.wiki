@@ -22,6 +22,15 @@ TODO: something about working on the command line
 
 Work through the steps detailed in [the Getting Started section of the README](https://github.com/marklogic/slush-marklogic-node#getting-started), **with the following additions**:
 
+- In this tutorial, we will assume that when you ["Run the generator"](https://github.com/marklogic/slush-marklogic-node#run-the-generator), you ran the following it from your home directory and gave it the name `slush-marklogic-node-tutorial`: 
+
+  ```bash
+  cd ~
+  slush marklogic-node slush-marklogic-node-tutorial
+  ```
+
+  So, this tutorial will assume your generated source code lives in `~/slush-marklogic-node`. If you generate the application in a different directory or give it a different name, simply modify the provided steps accordingly.
+
 - When you ["Run the generator"](https://github.com/marklogic/slush-marklogic-node#run-the-generator), choose the default options and make your admin password 'admin'. Your console should look like this:
 
 [[https://gist.githubusercontent.com/patrickmcelwee/abfd96e3e1a534170d6c2798f89d5ca0/raw/2964dc89c9cbf6b26da071ae0d5f4e3086b08cef/slush-tutorial-options.png]]
@@ -47,7 +56,7 @@ Once you login, you will see a Search page, with a search bar - but no search re
 **STOP!** Before we go any further, you need to check this new project into version control. Otherwise, you won't be able to tell your changes apart from the work done by the generator - and you won't be able to back out mistakes. In this tutorial, we will use git. So, enter the following into the command line:
 
 ```bash
-cd {path-to-project}
+cd ~/slush-marklogic-node-tutorial # Or wherever your source code lives
 git init
 git add .
 git commit -am "Initial slush-marklogic-node generated demo app"

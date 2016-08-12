@@ -103,10 +103,14 @@ Several things are happening here. For now, let's ignore the javascript and Angu
 2. We inject the `doc` into the controller. 
   - For the curious, the logic for getting the doc from MarkLogic actually lives in the detail route definition in `ui/app/route/routes.js`.
   - `$stateParams` is also injected. It is just an object holding the current URL parameters: in this case, the URI of the document stored in MarkLogic, which, you will notice, is part of the URL in your browser. It is something like `/sample-data/data-0.json`.
-3. We set up `ctrl` as the name for the scope, available in the template, as we saw above.
-4. There is a good deal of logic that sets up the default JSON and XML displays and makes them available to the template through `ctrl.xml` and `ctrl.json`. The logic depends on the incoming content-type of the data.
+3. We set up `ctrl` as the name for the scope (aka the stored information or state) available in the template, as we saw above.
+4. There is a good deal of logic that sets up the default JSON and XML views of the document content and makes tthose available to the template through `ctrl.xml` and `ctrl.json`. The logic depends on the incoming content-type of the data.
 5. The document content and its MarkLogic uri are made available to the template through `ctrl.doc` and `ctrl.uri`.
 
 ## Step 5: Introduce Some Business Logic
 
 TODO: perhaps calculate a pro-rated withdrawal penalty for anyone who has not maintained a balance for at least 5 years
+
+## Step 6: MarkLogic search
+
+TODO: Do we want to go this far in this recipe? Could search for others who share a first or last name in common and include the count as a fun-fact

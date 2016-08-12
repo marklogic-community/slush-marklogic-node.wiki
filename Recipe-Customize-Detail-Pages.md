@@ -71,7 +71,16 @@ Note the double curly-braces (`{{}}`). This is a signal to Angular, which proces
 Now you have the trick, and you can pull out additional elements. For example, try:
 
 ```html
-<p>You are welcome to discover more about {{ctrl.doc.name}}! A person with eyes of {{ctrl.doc.eyeColor}}, <span ng-if="ctrl.doc.gender === 'male'">his</span><span ng-if="ctrl.doc.gender === 'female'">her</span> favorite fruit is {{ctrl.doc.favoriteFruit}}. And <span ng-if="ctrl.doc.gender === 'male'">he</span><span ng-if="ctrl.doc.gender === 'female'">she</span> has a balance of {{ctrl.doc.balance}}.</p>
+<p>
+  You are welcome to discover more about {{ctrl.doc.name}}!
+  A person with eyes of {{ctrl.doc.eyeColor}},
+    <span ng-if="ctrl.doc.gender === 'male'">his</span>
+    <span ng-if="ctrl.doc.gender === 'female'">her</span>
+  favorite fruit is {{ctrl.doc.favoriteFruit}}. And
+    <span ng-if="ctrl.doc.gender === 'male'">he</span>
+    <span ng-if="ctrl.doc.gender === 'female'">she</span>
+  has a balance of {{ctrl.doc.balance}}.
+</p>
 ```
 
 Note the use of [`ng-if`](https://docs.angularjs.org/api/ng/directive/ngIf). There is [a long list of similar Angular directives](https://docs.angularjs.org/api/ng/directive) that can assist you in customizing your templates. (Don't try to learn them all at once!)

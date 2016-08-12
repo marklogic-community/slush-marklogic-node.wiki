@@ -10,6 +10,8 @@ All that power and flexibility is amazing, but it can be daunting when you sit d
 
 Along the way, we'll try to point out key MarkLogic features and some general best practices.
 
+Keep in mind that the particular tech stack used here (AngularJS, NodeJS, etc) is 100% arbitrary. **You can use your preferred tools to build a Web application backed by MarkLogic.** This app communicates with MarkLogic using the [MarkLogic REST API](https://docs.marklogic.com/guide/rest-dev). As long as you can make http requests, you can build an app against MarkLogic. (We even have [another version of this demo app generator that sets up a Java middle tier](https://github.com/rjrudin/slush-marklogic-spring-boot), instead of NodeJS.)
+
 Let's get started.
 
 ## Getting Started

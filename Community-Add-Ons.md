@@ -9,6 +9,7 @@ This page describes various drop-in community add-ons available for Slush genera
   - [[HighCharts (ml-highcharts-ng)|Community-Add-Ons#highcharts-ml-highcharts-ng]]
   - [[Histogram (ml-histogram-ng)|Community-Add-Ons#histogram-ml-histogram-ng]]
   - [[Lodlive (ml-lodlive-ng)|Community-Add-Ons#lodlive-ml-lodlive-ng]]
+  - [[View Files (view-file-ng)|Community-Add-Ons#view-files-view-file-ng]]
   - [[VisJS Graph Visualization (ml-visjs-graph-ng)|Community-Add-Ons#visjs-graph-visualization-ml-visjs-graph-ng]]
 - [[Back-end|Community-Add-Ons#Back-end]]
   - [[excel-lib|Community-Add-Ons#excel-lib]]
@@ -56,7 +57,12 @@ Directive for showing Histogram on top of (dynamically bucketed) date facets. De
 ### Lodlive (ml-lodlive-ng)
 LodLive project provides a demonstration of the use of Linked Data standards (RDF, SPARQL) to browse RDF resources. The application aims to spread linked data principles using a simple and friendly interface with reusable techniques.
 
-[ml-lodlive-ng](http://grtjn.github.io/ml-lodlive-ng)
+[ml-lodlive-ng](https://grtjn.github.io/ml-lodlive-ng)
+
+### View Files (view-file-ng)
+Angular directive for previewing files. Integrates a.o. highlighjs, videogular, ng-json-explorer, and x2js for viewing a.o. audio, html, json, pdf, text, video, and xml.
+
+[view-file-ng](https://grtjn.github.io/view-file-ng)
 
 ### VisJS Graph Visualization (ml-visjs-graph-ng)
 Easily generate a graph visualization for triples stored in MarkLogic, based on the VisJS Network library.
@@ -74,6 +80,11 @@ Allows for the generation of Microsoft excel (.xlsx) files.. Can be installed vi
 Code for some advanced custom facets that support for instance mlHistogram. Can be installed via [MLPM](http://registry.demo.marklogic.com/).
 
 [ml-constraints](https://github.com/grtjn/ml-constraints)
+
+### ml-datetime
+MarkLogic library with various date/time related functions. Parsers various compact, as well as written date/time patterns. It also includes some other helper functions, such as epoch to date/time and vice versa.
+
+[ml-datetime](https://github.com/grtjn/ml-datetime)
 
 ### triple-range-constraint
 Provides a module to easily create a MarkLogic custom constraint using a triple-range-query. This is helpful when composing a structured query. Can be installed via [MLPM](http://registry.demo.marklogic.com/).

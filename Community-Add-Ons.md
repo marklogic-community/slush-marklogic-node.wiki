@@ -14,6 +14,9 @@ This page describes various drop-in community add-ons available for Slush genera
 - [[Back-end|Community-Add-Ons#Back-end]]
   - [[excel-lib|Community-Add-Ons#excel-lib]]
   - [[ml-constraints|Community-Add-Ons#ml-constraints]]
+  - [[ml-datetime|Community-Add-Ons#ml-datetime]]
+  - [[ml-google-geocode|Community-Add-Ons#ml-google-geocode]]
+  - [[ml-unique|Community-Add-Ons#ml-unique]]
   - [[triple-range-constraint|Community-Add-Ons#triple-range-constraint]]
 
 ## Front-end
@@ -85,6 +88,16 @@ Code for some advanced custom facets that support for instance mlHistogram. Can 
 MarkLogic library with various date/time related functions. Parsers various compact, as well as written date/time patterns. It also includes some other helper functions, such as epoch to date/time and vice versa.
 
 [ml-datetime](https://github.com/grtjn/ml-datetime)
+
+### ml-google-geocode
+MarkLogic XQuery library for calling Google's geocoding endpoint.
+
+[ml-google-geocode](https://github.com/grtjn/ml-google-geocode)
+
+### ml-unique
+MarkLogic library for generating unique database URIs and IDs.
+
+[ml-unique](https://github.com/grtjn/ml-unique)
 
 ### triple-range-constraint
 Provides a module to easily create a MarkLogic custom constraint using a triple-range-query. This is helpful when composing a structured query. Can be installed via [MLPM](http://registry.demo.marklogic.com/).

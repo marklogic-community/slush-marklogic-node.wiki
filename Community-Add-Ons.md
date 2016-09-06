@@ -9,16 +9,23 @@ This page describes various drop-in community add-ons available for Slush genera
   - [[HighCharts (ml-highcharts-ng)|Community-Add-Ons#highcharts-ml-highcharts-ng]]
   - [[Histogram (ml-histogram-ng)|Community-Add-Ons#histogram-ml-histogram-ng]]
   - [[Lodlive (ml-lodlive-ng)|Community-Add-Ons#lodlive-ml-lodlive-ng]]
+  - [[Synonyms (ml-synonyms-ng)|Community-Add-Ons#synonyms-ml-synonyms-ng]]
   - [[View Files (view-file-ng)|Community-Add-Ons#view-files-view-file-ng]]
   - [[VisJS Graph Visualization (ml-visjs-graph-ng)|Community-Add-Ons#visjs-graph-visualization-ml-visjs-graph-ng]]
 - [[Back-end|Community-Add-Ons#Back-end]]
+  - [[doc-count-udf|Community-Add-Ons#doc-count-udf]]
   - [[excel-lib|Community-Add-Ons#excel-lib]]
   - [[ml-constraints|Community-Add-Ons#ml-constraints]]
+  - [[ml-decorators|Community-Add-Ons#ml-decorators]]
   - [[ml-datetime|Community-Add-Ons#ml-datetime]]
   - [[ml-github-api|Community-Add-Ons#ml-github-api]]
   - [[ml-google-geocode|Community-Add-Ons#ml-google-geocode]]
+  - [[ml-open-calais|Community-Add-Ons#ml-open-calais]]
+  - [[ml-snippeting|Community-Add-Ons#ml-snippeting]]
   - [[ml-unique|Community-Add-Ons#ml-unique]]
   - [[triple-range-constraint|Community-Add-Ons#triple-range-constraint]]
+
+Also consider browsing [Github-Search](http://github-search.demo.marklogic.com/) for additional resources.
 
 ## Front-end
 
@@ -63,6 +70,11 @@ LodLive project provides a demonstration of the use of Linked Data standards (RD
 
 [ml-lodlive-ng](https://grtjn.github.io/ml-lodlive-ng)
 
+### Synonyms (ml-synonyms-ng)
+Angular directive and service for handling search term synonyms for use with MarkLogic REST-api.
+
+[ml-synonyms-ng](https://github.com/grtjn/ml-synonyms-ng)
+
 ### View Files (view-file-ng)
 Angular directive for previewing files. Integrates a.o. highlighjs, videogular, ng-json-explorer, and x2js for viewing a.o. audio, html, json, pdf, text, video, and xml.
 
@@ -74,6 +86,11 @@ Easily generate a graph visualization for triples stored in MarkLogic, based on 
 [ml-visjs-graph-ng](https://github.com/patrickmcelwee/ml-visjs-graph-ng)
 
 ## Back-end
+
+### doc-count-udf
+A MarkLogic User Defined aggregation Function for accumulating elem/attr frequencies per uri.
+
+[doc-count-udf](https://github.com/grtjn/doc-count-udf)
 
 ### excel-lib
 Allows for the generation of Microsoft excel (.xlsx) files.. Can be installed via [MLPM](http://registry.demo.marklogic.com/).
@@ -90,6 +107,11 @@ MarkLogic library with various date/time related functions. Parsers various comp
 
 [ml-datetime](https://github.com/grtjn/ml-datetime)
 
+### ml-decorators
+Custom MarkLogic result decorator functions.
+
+[ml-decorators](https://github.com/grtjn/ml-decorators)
+
 ### ml-github-api
 MarkLogic library for querying the Github API.
 
@@ -99,6 +121,16 @@ MarkLogic library for querying the Github API.
 MarkLogic XQuery library for calling Google's geocoding endpoint.
 
 [ml-google-geocode](https://github.com/grtjn/ml-google-geocode)
+
+### ml-open-calais
+MarkLogic XQuery library for using Thomson Reuters Open Calais™ API.
+
+[ml-open-calais](https://github.com/grtjn/ml-open-calais)
+
+### ml-snippeting
+Custom MarkLogic snippeting functions.
+
+[ml-snippeting](https://github.com/grtjn/ml-snippeting)
 
 ### ml-unique
 MarkLogic library for generating unique database URIs and IDs.

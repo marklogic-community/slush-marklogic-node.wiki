@@ -15,6 +15,7 @@ This page describes various drop-in community add-ons available for Slush genera
   - [[excel-lib|Community-Add-Ons#excel-lib]]
   - [[ml-constraints|Community-Add-Ons#ml-constraints]]
   - [[ml-datetime|Community-Add-Ons#ml-datetime]]
+  - [[ml-github-api|Community-Add-Ons#ml-github-api]]
   - [[ml-google-geocode|Community-Add-Ons#ml-google-geocode]]
   - [[ml-unique|Community-Add-Ons#ml-unique]]
   - [[triple-range-constraint|Community-Add-Ons#triple-range-constraint]]
@@ -88,6 +89,11 @@ Code for some advanced custom facets that support for instance mlHistogram. Can 
 MarkLogic library with various date/time related functions. Parsers various compact, as well as written date/time patterns. It also includes some other helper functions, such as epoch to date/time and vice versa.
 
 [ml-datetime](https://github.com/grtjn/ml-datetime)
+
+### ml-github-api
+MarkLogic library for querying the Github API.
+
+[ml-github-api](https://github.com/grtjn/ml-github-api)
 
 ### ml-google-geocode
 MarkLogic XQuery library for calling Google's geocoding endpoint.

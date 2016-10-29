@@ -160,7 +160,7 @@ Deploy the changed file using `./ml local deploy modules` and then the results l
 ![](https://cloud.githubusercontent.com/assets/5972566/19828730/57277d46-9dce-11e6-8d38-8cb8eb471733.png)
 
 ## Use a Show More feature in facets
-The number of facets values that are shown is controlled by a `facet-option` in the search options xml. For the eyeColor facet, the limit is 5. For this example, let's change it to 3 (`rest-api/config/options/all.xml`):
+The number of facet values that are shown is controlled by a `facet-option` in the search options xml. For the eyeColor facet, the limit is 5. For this example, let's change it to 3 (`rest-api/config/options/all.xml`):
 ```
 ...
 <constraint name="eyeColor">
@@ -182,7 +182,9 @@ Now let's add a Show More functionality to the facet. In `ui/app/search/search.h
 
 ```
 ...
-<ml-facets class="col-md-3 right-col" facets="ctrl.response.facets" toggle="ctrl.toggleFacet(facet, value)" active-facets="ctrl.mlSearch.activeFacets" negate="ctrl.toggleNegatedFacet(facet,value)" show-more="ctrl.showMoreFacets(facet, facetName, 5)"></ml-facets>
+<ml-facets class="col-md-3 right-col" facets="ctrl.response.facets" toggle="ctrl.toggleFacet(facet, value)" 
+active-facets="ctrl.mlSearch.activeFacets" negate="ctrl.toggleNegatedFacet(facet,value)" 
+show-more="ctrl.showMoreFacets(facet, facetName, 5)"></ml-facets>
 ...
 ```
 Now it should look like this:

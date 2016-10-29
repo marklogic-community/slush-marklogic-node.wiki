@@ -5,6 +5,7 @@ Recipes on this page:
 - [Add a facet](#add-a-search-facet)
 - [Customize search results](#customize-search-results)
 - [Change the collection used in search](#change-the-collection-used-in-search)
+- [Use a Show More feature in facets](#use-a-show-more-feature-in-facets)
 
 ## Add a [search facet](http://docs.marklogic.com/guide/search-dev/search-api#id_77403)
 
@@ -157,3 +158,34 @@ I changed `rest-api/config/options/all.xml` to search the `people` collection:
 ```
 Deploy the changed file using `./ml local deploy modules` and then the results look like this:
 ![](https://cloud.githubusercontent.com/assets/5972566/19828730/57277d46-9dce-11e6-8d38-8cb8eb471733.png)
+
+## Use a Show More feature in facets
+The number of facets values that are shown is controlled by a `facet-option` in the search options xml. For the eyeColor facet, the limit is 5. For this example, let's change it to 3 (`rest-api/config/options/all.xml`):
+```
+...
+<constraint name="eyeColor">
+    <range type="xs:string" facet="true" collation="http://marklogic.com/collation/codepoint">
+      <facet-option>limit=3</facet-option>
+      <facet-option>frequency-order</facet-option>
+      <facet-option>descending</facet-option>
+      <json-property>eyeColor</json-property>
+    </range>
+  </constraint>
+...
+```
+Deploy the changes using `./ml local deploy modules`.
+
+The search page should look like this (make sure you've got at least 7 or 8 eyeColor values in your documents to be able to notice the changes in the facets):
+![](https://cloud.githubusercontent.com/assets/5972566/19829019/c3d2bef8-9dd6-11e6-8b14-9bf6fa53c3c2.png)
+
+Now let's add a Show More functionality to the facet. In `ui/app/search/search.html` add `show-more="ctrl.showMoreFacets(facet, facetName, 5)"` to the `ml-facets` element. The "5" is how many more facet values you want to load after clicking See More. Your HTML should look like this:
+
+```
+...
+<ml-facets class="col-md-3 right-col" facets="ctrl.response.facets" toggle="ctrl.toggleFacet(facet, value)" active-facets="ctrl.mlSearch.activeFacets" negate="ctrl.toggleNegatedFacet(facet,value)" show-more="ctrl.showMoreFacets(facet, facetName, 5)"></ml-facets>
+...
+```
+Now it should look like this:
+![](https://cloud.githubusercontent.com/assets/5972566/19829059/70c1f8d6-9dd7-11e6-9257-fa3327ff1802.png)
+
+Click See More to see more facets values. 

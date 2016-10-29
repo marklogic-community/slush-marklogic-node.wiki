@@ -3,7 +3,8 @@
 Recipes on this page:
 
 - [Add a facet](#add-a-search-facet)
-- [Customize Search Results](#customize-search-results)
+- [Customize search results](#customize-search-results)
+- [Change the collection used in search](#change-the-collection-used-in-search)
 
 ## Add a [search facet](http://docs.marklogic.com/guide/search-dev/search-api#id_77403)
 
@@ -112,8 +113,47 @@ Change to `ui/app/search/search-results.html` be:
   <hr/>
 </div>
 ```
-If you are already running your server using `gulp serve-local` the change should be detected and your browser should automatically refresh. If not, not `gulp build` and then refresh the browser.
+If you are already running your server using `gulp serve-local` the change should be detected and your browser should automatically refresh. If not, run `gulp build` and then refresh the browser.
 
 Your screen should now look something like this:
 
 ![](https://cloud.githubusercontent.com/assets/5972566/19828597/af13a506-9dca-11e6-85e5-120a1d8de5e3.png)
+
+## Change the collection used in search
+
+Sometimes you may load data into your database using a different collection than `data` which is what the slush application uses by default. When you go to search you'll see no results even though the data is in your database. 
+
+The collection to search against is in `rest-api/config/options/all.xml` in the `additional-query` section:
+
+```
+...
+<additional-query>
+    <cts:collection-query xmlns:cts="http://marklogic.com/cts">
+      <cts:uri>data</cts:uri>
+    </cts:collection-query>
+  </additional-query>
+...
+```
+In this example, I created a few json files for sample data in the `data` directory that look like this (`bob_jones.json`):
+```
+{
+  "name": "Bob Jones",
+  "eyeColor": "blue"
+}
+```
+I loaded the documents into my database and put them in the `people` collection using this mlcp command:
+```
+mlcp import -host localhost -port 8377 -username admin -password admin -input_file_path data -input_file_pattern '.*\.json' -output_collections people
+```
+I changed `rest-api/config/options/all.xml` to search the `people` collection:
+```
+...
+<additional-query>
+    <cts:collection-query xmlns:cts="http://marklogic.com/cts">
+      <cts:uri>people</cts:uri>
+    </cts:collection-query>
+  </additional-query>
+...
+```
+Deploy the changed file using `./ml local deploy modules` and then the results look like this:
+![](https://cloud.githubusercontent.com/assets/5972566/19828730/57277d46-9dce-11e6-8d38-8cb8eb471733.png)

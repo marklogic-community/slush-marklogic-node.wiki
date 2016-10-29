@@ -71,6 +71,8 @@ data, you should see the 'Name' facet on the search page.
 
 For this example, create a few documents using the Create page in the app. After creating a few documents, the search page should look something like this:
 
+![](https://cloud.githubusercontent.com/assets/5972566/19828588/84dc39d8-9dca-11e6-82e8-a8eadf4182f5.png)
+
 Instead of showing the uri for the file, let's use the name of the person in each document. Also, let's always show the company that the person works for in the search results.
 
 There are two changes we have to make in order for this to work:
@@ -113,3 +115,5 @@ Change to `ui/app/search/search-results.html` be:
 If you are already running your server using `gulp serve-local` the change should be detected and your browser should automatically refresh. If not, not `gulp build` and then refresh the browser.
 
 Your screen should now look something like this:
+
+![](https://cloud.githubusercontent.com/assets/5972566/19828597/af13a506-9dca-11e6-85e5-120a1d8de5e3.png)

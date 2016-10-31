@@ -3,6 +3,7 @@ This page describes various drop-in community add-ons available for Slush genera
 - [[Front-end|Community-Add-Ons#Front-end]]
   - [[Analytics Dashboard (ml-analytics-dashboard-ng)|Community-Add-Ons#analytics-dashboard-ml-analytics-dashboard-ng]]
   - [[D3-cloud (d3-cloud-ng)|Community-Add-Ons#d3-cloud-d3-cloud-ng]]
+  - [[Document Management (ml-document-management-ng)|Community-Add-Ons#document-management-ml-document-management-ng]]
   - [[Esri Maps (ml-esri-maps-ng)|Community-Add-Ons#esri-maps-ml-esri-maps-ng]]
   - [[File Upload (ml-uploader)|Community-Add-Ons#file-upload-ml-uploader]]
   - [[Google Maps (ml-google-maps-ng)|Community-Add-Ons#google-maps-ml-google-maps-ng]]
@@ -38,6 +39,11 @@ The Analytics Dashboard is a reporting service that allows your users to easily 
 AngularJS directive for showing a tag cloud using D3.js.  
 
 [d3-cloud-ng](http://grtjn.github.io/d3-cloud-ng/)
+
+### Document Management (ml-document-management-ng)
+Add a MarkLogic document explorer view to your AngularJS application. It also makes use of the MarkLogic DLS libraries for retaining versions of a file. 
+
+[ml-document-management-ng](https://github.com/ryanjdew/ml-document-management)
 
 ### Esri Maps (ml-esri-maps-ng)
 AngularJS directives with Esri Maps integration for use with MarkLogic REST-api.  

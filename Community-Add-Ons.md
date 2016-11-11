@@ -10,6 +10,7 @@ This page describes various drop-in community add-ons available for Slush genera
   - [[HighCharts (ml-highcharts-ng)|Community-Add-Ons#highcharts-ml-highcharts-ng]]
   - [[Histogram (ml-histogram-ng)|Community-Add-Ons#histogram-ml-histogram-ng]]
   - [[Lodlive (ml-lodlive-ng)|Community-Add-Ons#lodlive-ml-lodlive-ng]]
+  - [[OpenLayers Maps (ml-ol-maps-ng)|Community-Add-Ons#openLayers-maps-ml-ol-maps-ng]]
   - [[Synonyms (ml-synonyms-ng)|Community-Add-Ons#synonyms-ml-synonyms-ng]]
   - [[View Files (view-file-ng)|Community-Add-Ons#view-files-view-file-ng]]
   - [[VisJS Graph Visualization (ml-visjs-graph-ng)|Community-Add-Ons#visjs-graph-visualization-ml-visjs-graph-ng]]
@@ -75,6 +76,9 @@ Directive for showing Histogram on top of (dynamically bucketed) date facets. De
 LodLive project provides a demonstration of the use of Linked Data standards (RDF, SPARQL) to browse RDF resources. The application aims to spread linked data principles using a simple and friendly interface with reusable techniques.
 
 [ml-lodlive-ng](https://grtjn.github.io/ml-lodlive-ng)
+
+### OpenLayers Maps (ml-ol-maps-ng)
+AngularJS directives with OpenLayers Maps integration for use with MarkLogic REST-api.
 
 ### Synonyms (ml-synonyms-ng)
 Angular directive and service for handling search term synonyms for use with MarkLogic REST-api.

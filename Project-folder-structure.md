@@ -40,7 +40,7 @@
     - transforms/
       - Marklogic [REST
         transforms](https://docs.marklogic.com/guide/rest-dev/transforms)
-  - sample-data/ - 25 sample JSON files representing people - See the
+  - sample-data.zip - 3000 sample JSON files representing people - See the
     [README](https://github.com/marklogic/slush-marklogic-node#sample-data) for
     information on how to load them
   - src/ - custom XQuery or server-side Javascript that Roxy will deploy into

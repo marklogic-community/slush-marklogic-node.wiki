@@ -18,6 +18,7 @@ To create your production configuration files, use the following command:
 # gulp init-prod
 ```
 Then modify `deploy/production.properties` to contain the connection information required to deploy to the production server.
+
 ##### Avoid storing passwords with sourcecode
 Credentials in general can be stored in `/etc` and loaded into environment variables to be used by the middle tier. The following is a list of variables available:
 * `APP_NAME` The name of the application
@@ -29,7 +30,9 @@ Credentials in general can be stored in `/etc` and loaded into environment varia
 * `ML_GUEST_ACCESS` Boolean to allow guest access
 * `DISALLOW_UPDATES` Boolean to prevent updates (POST and PUT)
 * `APP_USERS_ONLY` Boolean requiring users to authenticate
+
 ##### Better fault tolerance in front end
 This is implemented by using the ng-idle library to detect connection problems
+
 ##### Whitelist endpoints
 Running adhoc queries against the RAPI may enable a user to access more information than intended.  Creating custom endpoints in the middle tier that allow the query to be scrubbed and validated before being proxied to the RAPI can reduce this threat. 

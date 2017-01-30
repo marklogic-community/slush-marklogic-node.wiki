@@ -4,7 +4,7 @@ Feature | Added By | Action Required
 Avoid storing credentials in sessions|Vanguard|None
 Use Digest Authentication|Vanguard|None
 Deploy Remotely|Vanguard|Yes
-Avoid storing passwords with sourcecode|Vanguard|Yes
+Avoid storing passwords in sourcecode|Vanguard|Yes
 Better fault tolerance in front end|Vanguard|None
 Whitelist endpoints|Vanguard|Yes
 
@@ -19,7 +19,7 @@ To create your production configuration files, use the following command:
 ```
 Then modify `deploy/production.properties` to contain the connection information required to deploy to the production server.
 
-##### Avoid storing passwords with sourcecode
+##### Avoid storing passwords in sourcecode
 Credentials in general can be stored in `/etc` and loaded into environment variables to be used by the middle tier. The following is a list of variables available:
 * `APP_NAME` The name of the application
 * `APP_PORT` The port used by the middle tier to listen for requests

@@ -11,6 +11,7 @@ This page describes various drop-in community add-ons available for Slush genera
   - [[Histogram (ml-histogram-ng)|Community-Add-Ons#histogram-ml-histogram-ng]]
   - [[Lodlive (ml-lodlive-ng)|Community-Add-Ons#lodlive-ml-lodlive-ng]]
   - [[OpenLayers Maps (ml-ol-maps-ng)|Community-Add-Ons#openlayers-maps-ml-ol-maps-ng]]
+  - [[Search Admin (ml-search-admin-ng)|Community-Add-Ons#search-admin-ml-search-admin-ng]]
   - [[Synonyms (ml-synonyms-ng)|Community-Add-Ons#synonyms-ml-synonyms-ng]]
   - [[View Files (view-file-ng)|Community-Add-Ons#view-files-view-file-ng]]
   - [[VisJS Graph Visualization (ml-visjs-graph-ng)|Community-Add-Ons#visjs-graph-visualization-ml-visjs-graph-ng]]
@@ -81,6 +82,11 @@ LodLive project provides a demonstration of the use of Linked Data standards (RD
 AngularJS directives with OpenLayers Maps integration for use with MarkLogic REST-api.
 
 [ml-ol-maps-ng](http://daveegrant.github.io/ml-ol-maps-ng/)
+
+### Search Admin (ml-search-admin-ng)
+Angular directives for editing marklogic search options.
+
+[ml-search-admin-ng](https://github.com/ryanjdew/ml-search-admin-ng)
 
 ### Synonyms (ml-synonyms-ng)
 Angular directive and service for handling search term synonyms for use with MarkLogic REST-api.

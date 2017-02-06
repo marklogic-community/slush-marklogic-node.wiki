@@ -1,4 +1,4 @@
-Once you created a new project, you will need to go through a few additional steps to get the code up and running. It relies on a few tools for that purpose:
+nOnce you created a new project, you will need to go through a few additional steps to get the code up and running. It relies on a few tools for that purpose:
 
 - [Roxy](https://github.com/marklogic/roxy)
 - [NPM](https://www.npmjs.org/)
@@ -66,8 +66,7 @@ designs: blues and MLU. Blues is a Bootswatch design and it is blue and flat.
 MLU is based on our site: [MarkLogic University Registration](https://mlu.marklogic.com/registration). 
 
 You can use main.less or blues.less or mlu.less.  You must include main.less 
-and uiux.less files for basic styling. See more about customizing on the [[Quick Customization 
-Recipes]] page. 
+and uiux.less files for basic styling. See more about customizing on the [[Quick Customization Recipes]] page. 
 
 ## ML Search
 

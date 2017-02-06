@@ -17,3 +17,5 @@ It comes with a barebones application, with a few of the most commonly used feat
 - [[Possible Issues]]
 - [[Background]]
 - [[Explaining the stack]]
+- For a quicker route to a useful demo, see the [[Pre-Built Starter Applications]]
+- If you are considering taking an app to production, see the [[Run in Production]] page

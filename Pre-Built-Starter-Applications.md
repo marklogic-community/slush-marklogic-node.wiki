@@ -1,6 +1,6 @@
 The template provided by Slush-MarkLogic-Node (the current repository) is useful for bootstrapping a custom demo application against MarkLogic. In some cases, however, you don't need the flexibility thus provided and do not want to do custom development to take the initial state to something you can use.
 
-For general purpose demos against MarkLogic that do not require custom development work, we recommend the following two demos:
+For general purpose demos against MarkLogic that do not require custom development work, we recommend the following two demo applications, which have many features worth demo-ing and are ready to use out-of-the-box:
 
 ## MarkLogic Discovery App
 

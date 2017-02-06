@@ -1,7 +1,7 @@
 This page describes various drop-in community add-ons available for Slush generated MarkLogic apps:
 
-- [[Front-end|Community-Add-Ons#Front-end]]
-  - [[Analytics Dashboard (ml-analytics-dashboard-ng)|Community-Add-Ons#analytics-dashboard-ml-analytics-dashboard-ng]]
+- [[Front-end|Reusable-Components-Front-and-Back-End#Front-end]]
+  - [[Analytics Dashboard (ml-analytics-dashboard-ng)|Reusable-Component-Front-and-Back-End#analytics-dashboard-ml-analytics-dashboard-ng]]
   - [[D3-cloud (d3-cloud-ng)|Community-Add-Ons#d3-cloud-d3-cloud-ng]]
   - [[Document Management (ml-document-management-ng)|Community-Add-Ons#document-management-ml-document-management-ng]]
   - [[Esri Maps (ml-esri-maps-ng)|Community-Add-Ons#esri-maps-ml-esri-maps-ng]]

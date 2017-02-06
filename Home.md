@@ -12,7 +12,7 @@ It comes with a barebones application, with a few of the most commonly used feat
 - [[Core Tools and Components]]
 - [[Project folder structure]]
 - [[Reusable Components]]
-- [[Customization recipes]]
+- [[Quick Customization Recipes]]
 - [[REST extensions]]
 - [[Possible Issues]]
 - [[Background]]

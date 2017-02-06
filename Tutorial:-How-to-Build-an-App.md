@@ -88,7 +88,7 @@ TODO: something about text editors / IDEs - referencing section on landing page,
 
 ### Create a new facet
 
-TODO: walk through some other facet based on the [['Add a facet' recipe|Customization-recipes#add-a-search-facet]].
+TODO: walk through some other facet based on the [['Add a facet' recipe|Quick-Customization-Recipes#add-a-search-facet]].
 
 ### Create human-friendly search result labels
 

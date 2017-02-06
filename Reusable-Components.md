@@ -2,31 +2,31 @@ This page describes various drop-in community add-ons available for Slush genera
 
 - [[Front-end|Reusable-Components#Front-end]]
   - [[Analytics Dashboard (ml-analytics-dashboard-ng)|Reusable-Components#analytics-dashboard-ml-analytics-dashboard-ng]]
-  - [[D3-cloud (d3-cloud-ng)|Community-Add-Ons#d3-cloud-d3-cloud-ng]]
-  - [[Document Management (ml-document-management-ng)|Community-Add-Ons#document-management-ml-document-management-ng]]
-  - [[Esri Maps (ml-esri-maps-ng)|Community-Add-Ons#esri-maps-ml-esri-maps-ng]]
-  - [[File Upload (ml-uploader)|Community-Add-Ons#file-upload-ml-uploader]]
-  - [[Google Maps (ml-google-maps-ng)|Community-Add-Ons#google-maps-ml-google-maps-ng]]
-  - [[HighCharts (ml-highcharts-ng)|Community-Add-Ons#highcharts-ml-highcharts-ng]]
-  - [[Histogram (ml-histogram-ng)|Community-Add-Ons#histogram-ml-histogram-ng]]
-  - [[Lodlive (ml-lodlive-ng)|Community-Add-Ons#lodlive-ml-lodlive-ng]]
-  - [[OpenLayers Maps (ml-ol-maps-ng)|Community-Add-Ons#openlayers-maps-ml-ol-maps-ng]]
-  - [[Search Admin (ml-search-admin-ng)|Community-Add-Ons#search-admin-ml-search-admin-ng]]
-  - [[Synonyms (ml-synonyms-ng)|Community-Add-Ons#synonyms-ml-synonyms-ng]]
-  - [[View Files (view-file-ng)|Community-Add-Ons#view-files-view-file-ng]]
-  - [[VisJS Graph Visualization (ml-visjs-graph-ng)|Community-Add-Ons#visjs-graph-visualization-ml-visjs-graph-ng]]
-- [[Back-end|Community-Add-Ons#Back-end]]
-  - [[doc-count-udf|Community-Add-Ons#doc-count-udf]]
-  - [[excel-lib|Community-Add-Ons#excel-lib]]
-  - [[ml-constraints|Community-Add-Ons#ml-constraints]]
-  - [[ml-decorators|Community-Add-Ons#ml-decorators]]
-  - [[ml-datetime|Community-Add-Ons#ml-datetime]]
-  - [[ml-github-api|Community-Add-Ons#ml-github-api]]
-  - [[ml-google-geocode|Community-Add-Ons#ml-google-geocode]]
-  - [[ml-open-calais|Community-Add-Ons#ml-open-calais]]
-  - [[ml-snippeting|Community-Add-Ons#ml-snippeting]]
-  - [[ml-unique|Community-Add-Ons#ml-unique]]
-  - [[triple-range-constraint|Community-Add-Ons#triple-range-constraint]]
+  - [[D3-cloud (d3-cloud-ng)|Reusable Components#d3-cloud-d3-cloud-ng]]
+  - [[Document Management (ml-document-management-ng)|Reusable Components#document-management-ml-document-management-ng]]
+  - [[Esri Maps (ml-esri-maps-ng)|Reusable Components#esri-maps-ml-esri-maps-ng]]
+  - [[File Upload (ml-uploader)|Reusable Components#file-upload-ml-uploader]]
+  - [[Google Maps (ml-google-maps-ng)|Reusable Components#google-maps-ml-google-maps-ng]]
+  - [[HighCharts (ml-highcharts-ng)|Reusable Components#highcharts-ml-highcharts-ng]]
+  - [[Histogram (ml-histogram-ng)|Reusable Components#histogram-ml-histogram-ng]]
+  - [[Lodlive (ml-lodlive-ng)|Reusable Components#lodlive-ml-lodlive-ng]]
+  - [[OpenLayers Maps (ml-ol-maps-ng)|Reusable Components#openlayers-maps-ml-ol-maps-ng]]
+  - [[Search Admin (ml-search-admin-ng)|Reusable Components#search-admin-ml-search-admin-ng]]
+  - [[Synonyms (ml-synonyms-ng)|Reusable Components#synonyms-ml-synonyms-ng]]
+  - [[View Files (view-file-ng)|Reusable Components#view-files-view-file-ng]]
+  - [[VisJS Graph Visualization (ml-visjs-graph-ng)|Reusable Components#visjs-graph-visualization-ml-visjs-graph-ng]]
+- [[Back-end|Reusable Components#Back-end]]
+  - [[doc-count-udf|Reusable Components#doc-count-udf]]
+  - [[excel-lib|Reusable Components#excel-lib]]
+  - [[ml-constraints|Reusable Components#ml-constraints]]
+  - [[ml-decorators|Reusable Components#ml-decorators]]
+  - [[ml-datetime|Reusable Components#ml-datetime]]
+  - [[ml-github-api|Reusable Components#ml-github-api]]
+  - [[ml-google-geocode|Reusable Components#ml-google-geocode]]
+  - [[ml-open-calais|Reusable Components#ml-open-calais]]
+  - [[ml-snippeting|Reusable Components#ml-snippeting]]
+  - [[ml-unique|Reusable Components#ml-unique]]
+  - [[triple-range-constraint|Reusable Components#triple-range-constraint]]
 
 Also consider browsing [Github-Search](http://github-search.demo.marklogic.com/) for additional resources.
 
@@ -69,7 +69,7 @@ Directive for using HighCharts with mlSearch. The charts can be used in response
 [Instructions for Slush](https://github.com/marklogic/slush-marklogic-node/issues/167#issuecomment-140533626)
 
 ### Histogram (ml-histogram-ng)
-Directive for showing Histogram on top of (dynamically bucketed) date facets. Designed to work with output from [[ml-constraints|Community-Add-Ons#ml-constraints]].
+Directive for showing Histogram on top of (dynamically bucketed) date facets. Designed to work with output from [[ml-constraints|Reusable Components#ml-constraints]].
 
 [ml-histogram-ng](https://grtjn.github.io/ml-histogram-ng)  
 

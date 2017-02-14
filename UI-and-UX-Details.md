@@ -80,6 +80,7 @@ The map template needs coordinates in the content.
 necessary. You would need to review the directives and change those accordingly.
 
 ### Cards
+(will be available in release 1.3.0)
 - Card Sample
 
 #### Customizing tips

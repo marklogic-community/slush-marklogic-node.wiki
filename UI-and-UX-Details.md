@@ -1,4 +1,4 @@
-There are four themes available in the 1.1.1 release. Each one is a complete site that can be used right out of the box. However, it is likely you will want to make changes. 
+There are five themes available in the 1.2.0 release. Each one is a complete site that can be used right out of the box. However, it is likely you will want to make changes. 
 
 - [General tips](#general-tips)
 - [CSS Structure](#css-structure)
@@ -20,7 +20,7 @@ The overall structure of the CSS has changed. The theme selectors are in the the
 
 You have several options for customizing your new project. 
 
-### Use one of the default themes that comes with version 1.1.1. 
+### Use one of the default themes that comes with version 1.2.0. 
 
 In this release, there are now four templates to choose from the setup prompts. 
 If you know what kind of site you would like, you can skip right to that choice in 
@@ -78,6 +78,14 @@ The map template needs coordinates in the content.
 
 - This uses Google map out of the box but it could be changed out for an Esri map if
 necessary. You would need to review the directives and change those accordingly.
+
+### Cards
+- Card Sample
+
+#### Customizing tips
+
+- One idea is to use the footer of the card on the search result to display an image related to your content. Some ideas are photos or iconography. 
+- Each card could be label with a class so the card colors could change per card. This would make it easy for a user to easily scan the results. 
 
 ### Strike off on your own.
 

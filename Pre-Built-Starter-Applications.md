@@ -6,10 +6,6 @@ For general purpose demos against MarkLogic that do not require custom developme
 
 This application is meant to provide quick ways to show-off key features in MarkLogic. To read details about features, setup and use please visit the README at https://github.com/ryanjdew/ml-slush-discovery-app.
 
-For additional questions not covered by the README, please contact [Sid Doshi](mailto:sid.doshi@marklogic.com).
-
 ## Document Explorer
 
 The Document Explorer allows users to upload binary files (PDFs, images, etc) and search against them. It also demonstrates MarkLogic's robust role-based security. (A user associated with a specific company/department can only view documents for their company/department.)
-
-If you are interested in learning more about this demo, please contact [Sid Doshi](mailto:sid.doshi@marklogic.com).

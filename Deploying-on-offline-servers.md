@@ -7,6 +7,8 @@ The best approach you can take is to use two environments:
 - one to build and package (connected to internet, could be your laptop, or a vm on your laptop)
 - one to deploy and run (disconnected from internet)
 
+Important note: we'll be zipping node_modules after install on the first environment. The architecture of that environment must match that of the production environment, or some of the node_modules might malfunction. If that is not an option, you might have to look into using npmbox to bring over npm packages. This does not apply to bower nor mlpm packages.
+
 # Pre-requisites 
 
 The vm or machine you use to build and package will not need the full development setup, but that is probably easiest. The least you need is:

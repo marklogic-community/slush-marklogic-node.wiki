@@ -1,6 +1,6 @@
-Occasionally people come across a situation where they need to deploy a slush-marklogic-node application on a server that has limited or no direct internet access for security reasons. Upon request access to github.com and npm registries is usually denied.
+Occasionally people come across a situation where they need to deploy a slush-marklogic-node application on a server that has limited or no direct internet access for security reasons. Upon explicit request access to github.com, npm registries, and such is usually denied.
 
-It is possible to deploy slush-marklogic-node in such situations just as well. It will take more effort though. Then again, keep in mind you don't need to deploy the full development tooling as well. You only need what is necessary to bootstrap MarkLogic, and run the middle-tier (in production mode).
+It is possible however to deploy slush-marklogic-node in such situations just as well. It will take more effort though. Then again, keep in mind you don't need to deploy the full development tooling as well. You only need what is necessary to bootstrap MarkLogic, run imports (if any), and run the middle-tier (in production mode, potentially as service).
 
 The best approach you can take is to use two environments:
 
@@ -9,39 +9,60 @@ The best approach you can take is to use two environments:
 
 # Pre-requisites 
 
-The vm or machine you use to build and package will need the full development setup. The production server should only really need:
+The vm or machine you use to build and package will not need the full development setup, but that is probably easiest. The least you need is:
+
+- Node.js (which includes NPM)
+- Git command-line tools
+- Roxy.jar
+- MLCP binary dist
+- some tool to package the project (as zip, tgz, etc)
+
+The production server should only really need:
 
 - MarkLogic Server (potentially with Converters & Filters)
-- Node.js (which comes with NPM)
+- Node.js (which includes NPM)
 - Java Runtime
 - and potentially the PM2 node pacakge for running the front-end as a service
 
-# Prep on dev
+# Building and packaging
 
-1. git clone
-2. cd folder
-3. node and npm installed
-4. npm install -g bower / gulp / mlpm (install with -g)
-5. git command line tools installed. done
-6. npm install, bower install, mlpm install 
-7. gulp build —-ignoreErrors
-8. roxy.jar in the local folder.
-9. mlcp in the local folder.
-10. zip the project folder.
+Prepare the environment by:
 
-# Prod steps to deploy and run
+- making sure node, npm, and git are installed
+- doing: `npm install -g bower gulp mlpm`
+
+To simplify the steps needed on the production server, some changes are recommended to the typical slush setup:
+
+- run: `npm install --save mlpm pm2`
+- edit deploy/app_specific.rb to replace `mlpm deploy` with `node node_modules/mlpm/bin/mlpm.js deploy` in the deploy_packages function (only needed when using mlpm packages)
+- copy local.json to prod.json, and adjust for use on the production server
+- copy deploy/local.properties to deploy/prod.properties, replace `local-server` with `prod-server`, and adjust for use on the production server
+- create import scripts to run on production using roxy.jar or mlcp directly (if needed)
+- copy roxy.jar into the project
+- unzip the MLCP binary dist into the project (could also be provided separately if preferred)
+
+To prepare for packaging:
+
+- npm install --only=production (skips devDependencies to save space)
+- bower install
+- mlpm install
+- gulp build --ignoreErrors
+
+And finish off by zipping everything (including roxy.jar and mlcp) into one big compressed file.
+
+# Deploy and run
 
 1. Unzip the package
 2. cd to package home
-3. Configure 
+3. Verify 
     1. prod.json  - 
         * ml-host with hostname
-    2. deploy\prod.properties  
-        *  prod-server with hostname
+    2. deploy/prod.properties  
+        * prod-server with hostname
         * admin username and password
-        * mlcp-home with full path of mlcp904 directory
-4. Run roxy -  java -jar roxy.jar prod install
-5. Import grace data -  prod-import-grace.bat  
-6. start application with node node_modules/pm2/bin/pm2 start ecosystem.json --env=prod
+        * mlcp-home with full path of mlcp directory (provided in package or separately)
+4. Bootstrap MarkLogic with: `java -jar roxy.jar prod install`
+5. Run production import scripts (if any) 
+6. Launch middle-tier with: `node node_modules/pm2/bin/pm2 start ecosystem.json --env=prod`
 
 

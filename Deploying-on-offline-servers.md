@@ -43,26 +43,26 @@ To simplify the steps needed on the production server, some changes are recommen
 
 To prepare for packaging:
 
-- npm install --only=production (skips devDependencies to save space)
-- bower install
-- mlpm install
-- gulp build --ignoreErrors
+- `npm install --only=production` (skips devDependencies to save space)
+- `bower install`
+- `mlpm install`
+- `gulp build --ignoreErrors`
 
 And finish off by zipping everything (including roxy.jar and mlcp) into one big compressed file.
 
 # Deploy and run
 
-1. Unzip the package
-2. cd to package home
-3. Verify 
-    1. prod.json  - 
+- Unzip the package
+- Cd to package home
+- Verify:
+    - prod.json:
         * ml-host with hostname
-    2. deploy/prod.properties  
+    - deploy/prod.properties:
         * prod-server with hostname
         * admin username and password
         * mlcp-home with full path of mlcp directory (provided in package or separately)
-4. Bootstrap MarkLogic with: `java -jar roxy.jar prod install`
-5. Run production import scripts (if any) 
-6. Launch middle-tier with: `node node_modules/pm2/bin/pm2 start ecosystem.json --env=prod`
+- Bootstrap MarkLogic with: `java -jar roxy.jar prod install`
+- Run production import scripts (if any) 
+- Launch middle-tier with: `node node_modules/pm2/bin/pm2 start ecosystem.json --env=prod`
 
 
